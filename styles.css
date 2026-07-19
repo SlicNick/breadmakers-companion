@@ -1,0 +1,67 @@
+html {
+    background-color: azure;
+}
+
+h1{
+    text-align: center;
+    font-size: 60px;
+}
+
+p {
+    text-align: center;
+    font-size: 24px;
+}
+
+table {
+    margin-bottom: 20px;
+    border-spacing: 0px;
+    background-color: lightgray;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+th{
+    font-weight: bold;
+    font-size: 30px;
+    border: 4px solid black;
+    border-right-width: 0px;
+    padding: 10px;
+    background-color: lightslategray;
+}
+
+td {
+    font-size: 20px;
+    text-align: center;
+    border-bottom: 2px solid black;
+    border-left: 2px solid black;
+}
+
+button {
+    padding: 10px;
+    font-size: 20px;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+input {
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.tableKey {
+    font-weight: bold;
+    background-color: darkgrey;
+}
+
+.rightmostTableData {
+    border-right: 2px solid black;
+}
+
+.rightmostTableHeader {
+    border-right-width: 4px;
+}

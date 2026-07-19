@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Hydration Calculator</title>
+        <script src="script.js"></script>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1>Hydration Calculator</h1>
+        <button type="button" onclick="toggle_mode('toggle_button', 'water_or_hydration', 'result_label')" id="toggle_button">Water-Needed Calculator</button>
+        <p>Flour Mass (g)</p>
+        <input id="flour_mass" type="number" oninput="calculate_and_update('flour_mass', 'water_or_hydration_input')">
+        <p id="water_or_hydration">Water Mass (g)</p>
+        <input id="water_or_hydration_input" type="number" oninput="calculate_and_update('flour_mass', 'water_or_hydration_input')">
+        <p id="result_label">Hydration Percentage: </p>
+        <div id="result"></div>
+        <button type="button" onclick="clearLocalStorage()">Clear Local Storage</button>
+
+        <a href="SaltCalculator.html">Salt Calculator</a>
+    </body>
+</html>
