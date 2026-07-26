@@ -5,20 +5,16 @@
         <script src="script.js"></script>
         <link rel="stylesheet" href="styles.css">
     </head>
-    <body>
+    <body onload="">
         <h1>Dough Calculator</h1>
-        <p>Total Mass (g)</p>
-        <input id="total_mass" type="number" oninput="flour_and_water('total_mass', 'hydration_pct', 'flour_and_water')">
+        <p>Total Flour (g)</p>
+        <input id="total_flour" type="number" oninput="calculate_and_display_dough('total_flour', 'hydration_pct', 'starter_pct', 'starter_hydration_pct', 'result')">
         <p>Hydration %</p>
-        <input id="hydration_pct" type="number" oninput="flour_and_water('total_mass', 'hydration_pct', 'flour_and_water')">
-        <p id="flour_and_water">Total Flour:    Total Water:   </p>
-
+        <input id="hydration_pct" type="number" oninput="calculate_and_display_dough('total_flour', 'hydration_pct', 'starter_pct', 'starter_hydration_pct', 'result')">
         <p>Starter %</p>
-        <button type="button" onclick="">10%</button>
-        <button type="button" onclick="">15%</button>
-        <button type="button" onclick="">20%</button>
-        <button type="button" onclick="">25%</button>
-        <button type="button" onclick="">30%</button>
+        <input id="starter_pct" type="number" oninput="calculate_and_display_dough('total_flour', 'hydration_pct', 'starter_pct', 'starter_hydration_pct', 'result')">
+        <p>Starter Hydration %</p>
+        <input id="starter_hydration_pct" type="number" oninput="calculate_and_display_dough('total_flour', 'hydration_pct', 'starter_pct', 'starter_hydration_pct', 'result')">
 
 
 
